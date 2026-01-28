@@ -11,7 +11,7 @@ function Weather(){
     }
     const ClickHandler=()=>{
         let apiKey="5f114b623b2c42d49c3102625230807"
-        axios.get(`http://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${field}&aqi=no`)
+        axios.get(`https://api.weatherapi.com/v1/current.json?key=${apiKey}&q=${field}&aqi=no`)
         .then((res)=>{
             setinfo(res.data)
             console.log(res.data)
